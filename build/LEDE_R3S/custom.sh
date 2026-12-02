@@ -265,7 +265,6 @@ CONFIG_PACKAGE_samba4-server=y
 CONFIG_PACKAGE_samba4-libs=y
 CONFIG_PACKAGE_luci-app-ramfree=y
 CONFIG_PACKAGE_luci-app-poweroff=y
-CONFIG_PACKAGE_luci-app-autoreboot=n
 
 # ------------------------------------------------------------------------------
 # 系统工具、Shell 与排错诊断
