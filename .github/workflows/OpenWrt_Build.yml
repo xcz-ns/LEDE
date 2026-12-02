@@ -204,7 +204,7 @@ jobs:
           
           echo "精简 target.mk 默认预装包..."
           sed -i \
-            -e 's|ddns-scripts_aliyun ddns-scripts_dnspod luci-app-ddns luci-app-upnp luci-app-autoreboot|luci-app-upnp luci-app-autoreboot|' \
+            -e 's|ddns-scripts_aliyun ddns-scripts_dnspod luci-app-ddns luci-app-upnp luci-app-autoreboot|luci-app-upnp|' \
             -e 's|luci-app-arpbind luci-app-filetransfer luci-app-vsftpd luci-app-ssr-plus luci-app-vlmcsd|luci-app-filetransfer|' \
             -e 's|luci-app-accesscontrol luci-app-nlbwmon luci-app-turboacc luci-app-wol|luci-app-turboacc|' \
             include/target.mk
