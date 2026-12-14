@@ -176,6 +176,7 @@ CONFIG_PACKAGE_luci-proto-wireguard=y
 CONFIG_PACKAGE_iptables-mod-fullconenat=y
 CONFIG_PACKAGE_firewall=y
 CONFIG_PACKAGE_firewall4=n
+CONFIG_USE_APK=n
 
 # --- 远程管理与文件传输 ---
 CONFIG_PACKAGE_openssh-client=y
