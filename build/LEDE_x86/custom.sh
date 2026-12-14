@@ -475,6 +475,7 @@ CONFIG_PACKAGE_kmod-wireguard=y
 CONFIG_PACKAGE_iptables-mod-fullconenat=y
 CONFIG_PACKAGE_firewall=y
 CONFIG_PACKAGE_firewall4=n
+CONFIG_USE_APK=n
 
 # --- 队列与流控加速 ---
 CONFIG_PACKAGE_kmod-sched-cake=y
