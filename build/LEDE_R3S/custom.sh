@@ -361,6 +361,7 @@ CONFIG_PACKAGE_kmod-r8152=y
 CONFIG_PACKAGE_autosamba=n
 CONFIG_PACKAGE_autosamba_INCLUDE_KSMBD=n
 CONFIG_PACKAGE_samba36-server=n
+CONFIG_USE_APK=n
 
 # ------------------------------------------------------------------------------
 # 无线驱动核心与 USB 网卡支持 (包含 MT7612U 与 RTL 系列)
