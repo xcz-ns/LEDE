@@ -158,6 +158,7 @@ EOF
 # ------------------------------------------------------------------------------
 cat >> .config <<EOF
 # --- Web 界面与美化 ---
+CONFIG_PACKAGE_luci-mod-admin-full=y
 CONFIG_PACKAGE_luci-theme-argon=y
 CONFIG_PACKAGE_luci-app-argon-config=y
 CONFIG_PACKAGE_luci-app-ttyd=y
