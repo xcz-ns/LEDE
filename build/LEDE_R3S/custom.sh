@@ -246,6 +246,7 @@ CONFIG_PACKAGE_iw=y
 # ------------------------------------------------------------------------------
 # LuCI Web 界面与应用扩展
 # ------------------------------------------------------------------------------
+CONFIG_PACKAGE_luci-mod-admin-full=y
 CONFIG_PACKAGE_luci-theme-argon=y
 CONFIG_PACKAGE_luci-app-argon-config=y
 CONFIG_PACKAGE_luci-app-ttyd=y
