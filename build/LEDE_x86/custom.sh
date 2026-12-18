@@ -357,6 +357,7 @@ EOF
 # LuCI 界面与主题插件
 # ------------------------------------------------------------------------------
 cat >> .config <<EOF
+CONFIG_PACKAGE_luci-mod-admin-full=y
 CONFIG_PACKAGE_luci-theme-argon=y
 CONFIG_PACKAGE_luci-app-argon-config=y
 CONFIG_PACKAGE_luci-app-ttyd=y
