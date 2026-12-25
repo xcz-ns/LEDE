@@ -1,8 +1,14 @@
+<p align="center">
+  <img src="./assets/readme/banner.png" width="100%" alt="LEDE 固件自动编译 —— 基于 GitHub Actions 的多设备 OpenWrt/LEDE 固件云端编译">
+</p>
+
 <div align="center">
 
 [![CI](https://img.shields.io/badge/CI-GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)](https://github.com/xcz-ns/LEDE/actions)
 [![源码](https://img.shields.io/badge/源码-coolsnowwolf%2Flede-00B65A?style=flat-square)](https://github.com/coolsnowwolf/lede)
 [![设备](https://img.shields.io/badge/设备-3%20款-4D6BFE?style=flat-square)]()
+
+[支持设备](#2-支持的设备) · [快速开始](#5-快速开始) · [配置项](#6-配置项说明) · [编译产物](#7-编译产物与发布) · [常见问题](#9-常见问题)
 
 </div>
 
@@ -69,6 +75,10 @@
 | `Sync Releases to WebDAV.yml` | `OpenWrt_Build` 成功或手动 | `target` | 下载最新 Release 资产并上传至 WebDAV |
 
 ### 4.2 主编译流程
+
+<p align="center">
+  <img src="./assets/readme/flow.png" width="100%" alt="一次构建怎么产出固件：解析参数 → 准备环境 → 生成配置 → 执行编译 → 发布产物">
+</p>
 
 1. `prepare` 解析 `MODEL` 生成构建矩阵，并加载 `build/<MODEL>/settings.ini` 到环境变量。
 2. 释放磁盘空间、安装编译依赖，用 LVM 合并 `/` 与 `/mnt` 可用空间并挂载到 `/github-builder`。
